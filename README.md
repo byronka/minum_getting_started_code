@@ -11,10 +11,16 @@ Test the program:
 mvn test
 ```
 
+Build the program into a jar:
+
+```shell
+mvn clean package
+```
+
 Run the program:
 
 ```shell
-mvn compile exec:java
+java -jar target/myproject-1.0-jar-with-dependencies.jar
 ```
 
 and hit http://localhost:8080 and http://localhost:8080/book
